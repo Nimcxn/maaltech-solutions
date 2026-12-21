@@ -1460,7 +1460,7 @@ main {
   color: #ece6da;
 }
 @media (max-width: 820px) {
-  .menu { display: flex; position: fixed; left: 50%; bottom: calc(16px + env(safe-area-inset-bottom)); transform: translateX(-50%); z-index: 60; gap: 4px; padding: 6px; background: rgba(15,23,42,.8); border: 1px solid rgba(167,139,250,.2); box-shadow: 0 14px 40px -12px rgba(0,0,0,.7); font-size: 11px; }
+  .menu { display: flex; position: fixed; left: 50%; top: 78px; transform: translateX(-50%); z-index: 60; gap: 4px; padding: 6px; background: rgba(15,23,42,.8); border: 1px solid rgba(167,139,250,.2); box-shadow: 0 14px 40px -12px rgba(0,0,0,.7); font-size: 11px; }
   .menu a { padding: 10px 14px; border-radius: 99px; }
   .menu a.is-active { background: rgba(167,139,250,.18); color: #ece6da; }
   .menu a::after { display: none; }
