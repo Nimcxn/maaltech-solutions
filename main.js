@@ -311,7 +311,7 @@
         if (!en.isIntersecting) return;
         io.disconnect();
         const s = document.createElement('script');
-        s.src = 'js/globe.min.js';
+        s.src = 'globe.min.js';
         s.onload = () => {
           try {
             window.Globe.initGlobe(globeCanvas, {
