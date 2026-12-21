@@ -1465,3 +1465,5 @@ main {
   .menu a.is-active { background: rgba(167,139,250,.18); color: #ece6da; }
   .menu a::after { display: none; }
 }
+@media (hover: none) { .mask__top { display: none; } }
+@media (max-width: 480px) { .status { font-size: 12px; white-space: nowrap; padding: 7px 12px; } }
